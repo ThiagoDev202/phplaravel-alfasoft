@@ -1,0 +1,50 @@
+Recrutamento laravel Alfasoft - Thiago
+
+Mensagem do email:
+
+Olá Thiago!
+
+No seguimento da nossa conversa, deixo de seguida instruções para a realização do exercício.
+
+O objectivo é que resolvas o máximo de pontos possível, posteriormente eu avalio o teu exercício e voltamos a falar.
+
+Os exercícios realizados em tecnologias diferentes da escolhida serão desconsiderados e a candidatura será interrompida.
+
+Este é o enunciado: https://docs.google.com/document/d/1yYCJP0PsZfgYGQOqmQyTuzy7UTg-0ddqkj2lC5038l4/edit?usp=sharing
+
+Deixamos de seguida os dados necessários para aceder ao ambiente onde o exercício deverá ficar disponível e funcional após a realização do exercício.
+
+O URL para aceder ao site deverá ser o seguinte:   https://thiagofernandes-lv.recruitment.alfasoft.pt
+
+Neste URL está já disponível uma instalação base do Laravel (10). Pode utilizar como base esta instalação para a realização do exercício, e poderá também proceder à instalação de uma outra versão de Laravel à sua escolha.
+
+Para aceder à base de dados do ambiente (PHPMyAdmin), deverá utilizar o seguinte URL: https://pma.recruitment.alfasoft.pt
+
+Finalmente, para aceder ao gestor de ficheiros, terminal e outras funcionalidades (CloudCMD), deverá utilizar este URL:   https://thiagofernandes-lv.recruitment.alfasoft.pt/cloudcmd
+
+Para aceder ao PHPMyAdmin e CloudCMD deverá utilizar as credenciais abaixo. De notar que estas credenciais foram também já colocadas no ficheiro .env do Laravel para correcto acesso à base de dados:
+
+SSH/SFTP:   recruitment.alfasoft.pt:22
+MARIADB:    recruitment.alfasoft.pt:3306
+
+Username:   thiagofernandes-lv
+Password:   cdqWEIfUjUVcvbJ
+
+Os ficheiros poderão ser acedidos via CloudCMD ou SFTP (over SSH):
+Username:   thiagofernandes-lv
+Password:   cdqWEIfUjUVcvbJ
+Hostname:   recruitment.alfasoft.pt
+
+
+A base de dados poderá ser acedida via PHPMyAdmin ou conexão direta:
+Username:    thiagofernandes-lv
+Password:    cdqWEIfUjUVcvbJ
+Hostname:    recruitment.alfasoft.pt
+
+Peço-te que no final do dia ou quando terminares o exercício deixes este ambiente funcional, e que utilizes GIT para armazenares o projecto num repositório, para que possamos ver o que foi implementado de forma mais fácil. Quando terminares envias um email a confirmar e os dados do repositório para que possamos avaliar o exercício.
+
+Estamos a considerar hora de início às 10:00, pelo que o prazo de entrega será às 19:00 de Brasília. Seria o equivalente a aproximadamente um dia de trabalho, 8 horas mais uma hora de almoço.
+
+Confirma que recebeste este email, por favor.
+
+Obrigado e boa sorte.
